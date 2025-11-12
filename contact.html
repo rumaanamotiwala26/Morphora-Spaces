@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Morphora — Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="./">
+        <svg class="logo logo-glow" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="mgrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#10B981"/>
+              <stop offset="100%" stop-color="#064E3B"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="32" height="32" rx="9" fill="#0b0f0d" opacity="0.7" stroke="url(#mgrad)" stroke-opacity="0.35"/>
+          <path d="M6 26 V10 l6 10 6-10 6 10 6-10 v16" fill="none" stroke="url(#mgrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text"><span class="brand-top">MORPHORA</span><span class="brand-bottom">SPACES</span></span>
+      </a>
+      <nav class="center-nav" aria-label="primary">
+        <a href="./about.html">About</a>
+        <a href="./portfolio.html">Portfolio</a>
+        <a href="./resources.html">Resources</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+      <a class="call" href="tel:+917719155155" aria-label="Call +91 77191 55155">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6.6 10.8c1.2 2.3 3.3 4.4 5.6 5.6.5.3 1.2.1 1.6-.3l1.1-1.1c.3-.3.8-.4 1.2-.2l3 1.2c.5.2.9.7.9 1.2V19c0 1.1-.9 2-2 2C9.7 21 3 14.3 3 5c0-1.1.9-2 2-2h1.7c.6 0 1.1.4 1.3.9l1.2 3c.2.4.1.9-.2 1.2l-1.1 1.1c-.4.4-.6 1.1-.3 1.6z" fill="#e6fff4"/>
+        </svg>
+        <span>+91 77191 55155</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="enquiry" id="enquiry">
+      <h2>Enquiry</h2>
+      <form class="wrap" onsubmit="event.preventDefault(); alert('Thank you — we\'ll call you back shortly.'); this.reset();">
+        <div class="field">
+          <label for="name">Name *</label>
+          <input class="input" id="name" name="name" type="text" placeholder="Your full name" required />
+        </div>
+        <div class="field">
+          <label for="company">Company Name</label>
+          <input class="input" id="company" name="company" type="text" placeholder="Optional" />
+        </div>
+        <div class="field">
+          <label for="email">Email Id *</label>
+          <input class="input" id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="city">City Name *</label>
+          <input class="input" id="city" name="city" type="text" placeholder="City" required />
+        </div>
+        <div class="field">
+          <label for="area">Project Area *</label>
+          <input class="input" id="area" name="area" type="text" placeholder="Enter the area of your project in Sq.Ft." required />
+          <span class="help">Enter the area of your project in Sq.Ft.</span>
+        </div>
+        <div class="field">
+          <label for="mobile">Mobile Number *</label>
+          <input class="input" id="mobile" name="mobile" type="tel" placeholder="e.g., +91 77191 55155" required />
+        </div>
+        <div class="field" style="grid-column: 1 / -1">
+          <label for="info">Additional Information</label>
+          <textarea class="textarea" id="info" name="info" placeholder="Enter your message or any additional information."></textarea>
+        </div>
+        <div class="actions" style="grid-column: 1 / -1">
+          <button class="btn primary" type="submit">Get a Callback!</button>
+        </div>
+      </form>
+    </section>
+    <section class="contact" id="contact-details">
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 10l8-6 8 6v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8z" stroke="currentColor" stroke-width="1.5"/><path d="M9 20v-6h6v6" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div>
+            <h3>Address</h3>
+            <p>Mumbai Studio<br/>Bandra (W), Mumbai, MH</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="1.5"/><path d="M4 8l8 5 8-5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:studio@example.com">studio@example.com</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 10.8c1.2 2.3 3.3 4.4 5.6 5.6.5.3 1.2.1 1.6-.3l1.1-1.1c.3-.3.8-.4 1.2-.2l3 1.2c.5.2.9.7.9 1.2V19c0 1.1-.9 2-2 2C9.7 21 3 14.3 3 5c0-1.1.9-2 2-2h1.7c.6 0 1.1.4 1.3.9l1.2 3c.2.4.1.9-.2 1.2l-1.1 1.1c-.4.4-.6 1.1-.3 1.6z" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <h3>Call Us</h3>
+            <p><a href="tel:+917719155155">+91 77191 55155</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand & Description -->
+    <div class="footer-brand">
+      <h2>MORPHORA SPACES</h2>
+      <p>We don’t just design interiors — we transform them. Creative, strategic, and future-ready spaces that inspire work and life.</p>
+      <a href="https://wa.me/917719155155" target="_blank" class="whatsapp-btn">
+        <img src="images/whatsapp-icon.png" alt="WhatsApp"/> Chat with Us
+      </a>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About Us</a></li>
+        <li><a href="./real-estate.html">
+
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
+
